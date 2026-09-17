@@ -10,7 +10,7 @@ on:
 jobs:
   runner:
     runs-on: ubuntu-latest
-    container: ghcr.io/opencidn/cidn/runner:v0.0.110
+    container: ghcr.io/opencidn/cidn/runner:v0.0.111
     steps:
       - shell: sh
         run: runner --handler-name=cidn-${{ github.run_number }} --update-duration=10s --duration=5h --concurrency=16 ${{ secrets.ARGS_CIDN }}
